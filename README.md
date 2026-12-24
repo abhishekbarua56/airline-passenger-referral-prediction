@@ -10,6 +10,12 @@ The project integrates **Data Preprocessing, Natural Language Processing (NLP), 
 
 Airline customer recommendations are valuable indicators of customer satisfaction and loyalty. This project uses historical passenger reviews and service ratings to predict whether a passenger would recommend an airline.
 
+## Project Architecture
+
+The following diagram illustrates the complete end-to-end workflow, from data preprocessing and model development to API deployment using FastAPI and Docker.
+
+![Airline Passenger Referral Prediction Architecture](Airline%20Referral%20Prediction%20Pipeline.png)
+
 **Business Objective:**  
 Develop a machine learning classification system that helps airlines understand passenger recommendation behaviour and identify factors associated with customer experience.
 
